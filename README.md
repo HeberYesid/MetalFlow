@@ -2,9 +2,9 @@
 
 **Proyecto ficticio de portafolio · Gestión comercial B2B**
 
-[Probar la demo](https://heberyesid.github.io/MetalFlow/) · [Ver el recorrido en video](docs/demo.webm) · [Arquitectura](docs/architecture.md) · [Pruebas](docs/testing.md)
+[Probar la demo](https://heberyesid.github.io/MetalFlow/) · [Ver video con controles](docs/demo.webm) · [Arquitectura](docs/architecture.md) · [Pruebas](docs/testing.md)
 
-![Panel de MetalFlow con indicadores y actividad](docs/screenshots/inicio.png)
+[![Recorrido de MetalFlow desde el panel hasta la entrega parcial](docs/recorrido.webp)](docs/demo.webm)
 
 Una empresa industrial necesita convertir una lista de productos en una oferta y entregar el pedido por partes sin perder el saldo pendiente. MetalFlow recorre ese proceso desde el catálogo hasta la remisión. La empresa, los clientes, los importes y las conversaciones son ficticios. El proyecto no representa un encargo comercial ni acredita resultados de producción.
 
