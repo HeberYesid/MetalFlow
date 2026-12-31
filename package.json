@@ -1,0 +1,41 @@
+{
+  "name": "metalflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "example": "node scripts/example.mjs",
+    "test:e2e": "node scripts/check.mjs",
+    "dev:sqlite": "vite --host 127.0.0.1 --mode localdb",
+    "coverage": "vitest run --coverage",
+    "test:sqlite": "node scripts/sqlite-check.mjs"
+  },
+  "dependencies": {
+    "@e965/xlsx": "^0.20.3",
+    "decimal.js": "^10.6.0",
+    "docx": "^9.16.2",
+    "jose": "^6.3.1",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2",
+    "vitest": "5.1.2"
+  },
+  "description": "Proyecto ficticio de gestión comercial B2B"
+}
